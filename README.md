@@ -1,4 +1,4 @@
-<img width="287" height="150" alt="architecture" src="https://github.com/user-attachments/assets/c23f03d0-5dca-43a5-9cec-dd82e5440888" /># Lab 02: Building a Secure 2-Tier Web Application in Azure
+Lab 02: Building a Secure 2-Tier Web Application in Azure
 
 **Author:** Howells Ekwueme · **Level:** Beginner · **Time:** 60 minutes
 
@@ -22,42 +22,7 @@ This lab builds an IaaS network with a web server in a public subnet and a datab
 **Limitations:** This is a learning design with one VM per tier and no high availability, backups or monitoring. A compromised web server could still reach the database.
 
 ## Architecture
-![Uploa<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1b1b1b">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
-<rect width="900" height="470" fill="#fff"/>
-<g stroke="#0078d4" stroke-width="1.5">
-<rect x="250" y="20" width="630" height="430" rx="10" fill="#f3f9fd"/>
-<rect x="275" y="60" width="580" height="370" rx="8" fill="#e8f3fc"/>
-<rect x="305" y="100" width="520" height="130" rx="8" fill="#fff" stroke-dasharray="6 4"/>
-<rect x="305" y="285" width="520" height="130" rx="8" fill="#fff" stroke-dasharray="6 4"/>
-<rect x="450" y="135" width="230" height="75" rx="6" fill="#deecf9"/>
-<rect x="450" y="320" width="230" height="75" rx="6" fill="#deecf9"/>
-<rect x="20" y="140" width="150" height="65" rx="6" fill="#fff"/>
-</g>
-<g font-weight="bold">
-<text x="565" y="45">Resource group: rg-lab02-yourname (East US)</text>
-<text x="565" y="85">VNet: vnet-lab02 (10.0.0.0/16)</text>
-<text x="565" y="122">Public subnet: snet-web (10.0.1.0/24)</text>
-<text x="565" y="307">Private subnet: snet-db (10.0.2.0/24)</text>
-<text x="565" y="162">vm-web-01</text>
-<text x="565" y="347">vm-db-01</text>
-<text x="95" y="170">Internet</text>
-</g>
-<text x="95" y="190">Administrator / users</text>
-<text x="565" y="182">Public IP + NSG</text>
-<text x="565" y="200">Inbound: SSH 22, HTTP 80</text>
-<text x="565" y="367">Private IP 10.0.2.4, no public IP</text>
-<text x="565" y="385">NSG: vm-db-01-nsg</text>
-<g stroke="#333" stroke-width="1.5" fill="none" marker-end="url(#a)">
-<path d="M170 172H450"/>
-<path d="M565 210V320"/>
-</g>
-<text x="210" y="162" font-size="12">1. SSH / HTTP</text>
-<text x="720" y="255" font-size="12">2. Allowed: 10.0.1.0/24</text>
-<text x="720" y="273" font-size="12">Other VNet traffic: denied</text>
-</svg>
-ding architecture.svg…]()
-
+<img width="287" height="150" alt="architecture" src="https://github.com/user-attachments/assets/c23f03d0-5dca-43a5-9cec-dd82e5440888" />
 
 ## Prerequisites
 
