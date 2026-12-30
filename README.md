@@ -1,6 +1,6 @@
 Lab 02: Building a Secure 2-Tier Web Application in Azure
 
-**Author:** Howells Ekwueme · **Level:** Beginner · **Time:** 60 minutes
+**Author:** Howells Ekwueme · **Level:** Beginner · 
 
 ## Overview
 
@@ -22,7 +22,7 @@ This lab builds an IaaS network with a web server in a public subnet and a datab
 **Limitations:** This is a learning design with one VM per tier and no high availability, backups or monitoring. A compromised web server could still reach the database.
 
 ## Architecture
-<img width="287" height="150" alt="architecture" src="https://github.com/user-attachments/assets/c23f03d0-5dca-43a5-9cec-dd82e5440888" />
+<img width="300" height="200" alt="architecture" src="https://github.com/user-attachments/assets/c23f03d0-5dca-43a5-9cec-dd82e5440888" />
 
 ## Prerequisites
 
