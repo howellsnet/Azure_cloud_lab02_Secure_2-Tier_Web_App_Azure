@@ -2,6 +2,12 @@ Lab 02: Building a Secure 2-Tier Web Application in Azure
 
 **Author:** Howells Ekwueme · **Level:** Beginner · 
 
+🎥 Watch me build this lab!
+👉 Watch the video walkthrough on Loom
+[![Watch the video](<img width="1213" height="692" alt="Lab2_thumbnail" src="https://github.com/user-attachments/assets/e900b691-e771-4a59-a990-fb71e745eff8" />
+)](https://www.loom.com/share/61754ac8f5824f6796cd58c78539a543)
+
+
 ## Overview
 
 This lab builds an IaaS network with a web server in a public subnet and a database server in a private subnet, protected by Network Security Groups (NSGs). No web or database software is installed; the focus is network design and access control.
