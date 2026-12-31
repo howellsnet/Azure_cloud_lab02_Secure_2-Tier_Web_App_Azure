@@ -1,10 +1,9 @@
 Lab 02: Building a Secure 2-Tier Web Application in Azure
 
-**Author:** Howells Ekwueme · **Level:** Beginner · 
+**Author:** Howells Ekwueme · 
 
 🎥 Watch me build this lab!
-👉 Watch the video walkthrough on Loom
-[![Watch the video](<img width="1213" height="692" alt="Lab2_thumbnail" src="https://github.com/user-attachments/assets/e900b691-e771-4a59-a990-fb71e745eff8" />
+👉 [![Watch the video](<img width="1213" height="692" alt="Lab2_thumbnail" src="https://github.com/user-attachments/assets/e900b691-e771-4a59-a990-fb71e745eff8" />
 )](https://www.loom.com/share/61754ac8f5824f6796cd58c78539a543)
 
 
